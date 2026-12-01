@@ -79,9 +79,8 @@ Missing arrival-delay values for cancelled and diverted flights were not replace
 
 ## 📁 Project Files
 
-- `Untitled4.ipynb` – Python analysis notebook.
-- `airline_cleaned_data.csv` – Cleaned flight dataset (upload pending).
-
+- `Untitled4.ipynb` – Complete Python analysis notebook.
+- `airline_data_part_1.csv.gz` to `airline_data_part_51.csv.gz` – Compressed cleaned dataset, split into 51 parts for easier storage and access.
 ## 📝 Conclusion
 
 This project demonstrates how Python-based data analysis can help identify flight performance patterns, understand delay contributors, and support data-driven operational decisions.
